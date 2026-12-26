@@ -4,9 +4,11 @@ title: "Reading List"
 ---
 
 ### Current
-- The Cuckoo's Egg - Cliff Stoll
+
 
 ### 2026
+- Blockers - Michael Lewis
+- The Cuckoo's Egg - Cliff Stoll
 - Ghost in the Wires - Kevin Mitnick
 - Don't Believe Everything You Think - Joseph Nguyen
 - Too Big to Fail - Andrew Ross Sorkin
